@@ -1,0 +1,11 @@
+case_id,created_at,channel,customer_type,description,notes
+C-1001,2025-12-01,email,retail,"Customer reports duplicate charge on card payment.","Mentions payment reference 88321. Wants refund." 
+C-1002,2025-12-02,chat,retail,"Unable to login after password reset.","Error shown: 'Account locked'." 
+C-1003,2025-12-03,phone,business,"KYC documents rejected; customer claims they uploaded correct files.","VIP small business. Deadline tomorrow." 
+C-1004,2025-12-04,email,retail,"Customer complains about rude support agent.","Asks for escalation to manager." 
+C-1005,2025-12-05,email,retail,"Suspicious transactions reported; customer claims fraud.","Multiple small transactions overnight. Urgent." 
+C-1006,2025-12-06,portal,business,"API integration failing; webhook not received.","Possible outage. Multiple clients impacted." 
+C-1007,2025-12-07,email,retail,"Requests closure of account and deletion of data.","Mentions GDPR and legal complaint." 
+C-1008,2025-12-08,chat,retail,"Refund promised two weeks ago not received.","Customer frustrated. Wants timeline." 
+C-1009,2025-12-09,phone,retail,"Card delivery delayed beyond expected timeframe.","Needs replacement card urgently." 
+C-1010,2025-12-10,email,business,"Monthly statement missing several entries.","Finance team needs corrected statement today."

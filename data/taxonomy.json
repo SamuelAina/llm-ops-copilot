@@ -1,0 +1,13 @@
+{
+  "categories": [
+    "Payments & Billing",
+    "Account Access",
+    "KYC / Onboarding",
+    "Complaints",
+    "Fraud / Suspicious Activity",
+    "Technical Issue",
+    "Regulatory / Legal",
+    "General Enquiry"
+  ],
+  "priorities": ["P0", "P1", "P2", "P3"]
+}

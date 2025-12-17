@@ -1,0 +1,38 @@
+[
+  {
+    "case": {
+      "case_id": "C-1001",
+      "created_at": "2025-12-01",
+      "channel": "email",
+      "customer_type": "retail",
+      "description": "Customer reports duplicate charge on card payment.",
+      "notes": "Mentions payment reference 88321. Wants refund."
+    },
+    "expected_analysis": {
+      "category": "Payments & Billing",
+      "priority": "P2",
+      "risk_flags": [],
+      "entities": ["payment_reference:88321"]
+    },
+    "gold_analysis": {
+      "case_id": "C-1001",
+      "summary_bullets": [
+        "Customer reports duplicate card charge",
+        "Customer requests refund"
+      ],
+      "category": "Payments & Billing",
+      "priority": "P2",
+      "entities": ["payment_reference:88321"],
+      "next_actions": [
+        "Verify transaction history",
+        "Initiate refund if duplicate confirmed"
+      ],
+      "draft_response": "We are reviewing the duplicate charge and will update you shortly.",
+      "risk_flags": [],
+      "confidence": 0.85,
+      "grounded_policy_snippets": [
+        "Duplicate payment complaints fall under Payments & Billing."
+      ]
+    }
+  }
+]
